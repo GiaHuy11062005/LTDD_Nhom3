@@ -9,7 +9,7 @@
 | STT | Họ và tên | Mã số sinh viên |
 | :---: | :--- | :---: |
 | 1 | Trần Trung Tín | 2380602255 |
-| 2 | Ngô Gia Guy | 2380600837 |
+| 2 | Ngô Gia Huy | 2380600837 |
 | 3 | Nguyễn Phạm Quỳnh | 2380601884 |
 
 ## VIDEO DEMO HƯỚNG DẪN SỬ DỤNG

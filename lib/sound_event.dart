@@ -4,13 +4,19 @@ class SoundEvent {
   final double decibel;
   final double threshold;
   final String suspectedSource;
+  final double? baselineDecibel;
 
   const SoundEvent({
     required this.timestamp,
     required this.decibel,
     required this.threshold,
     required this.suspectedSource,
+    this.baselineDecibel,
   });
+
+  /// Độ chênh lệch tăng thêm so với mức nền môi trường (nếu đã đo nền)
+  double? get increaseFromBaseline =>
+      baselineDecibel == null ? null : decibel - baselineDecibel!;
 
   /// Phân loại tác nhân gây tiếng ồn dựa trên cường độ âm thanh (dB)
   static String classifySource(double db) {
